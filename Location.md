@@ -16,4 +16,4 @@ location:<br />
   y: 25 #respawning coords<br />
   z: 30 #respawning coords<br />
   yaw: 0.0 #respawning direction<br />
-  `pitch: 0.0 #respawning direction`
+  pitch: 0.0 #respawning direction<br />
