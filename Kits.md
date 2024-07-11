@@ -1,1 +1,36 @@
-123
+Player will obtain set of items contains in `Set-of-items-Groups` <br />
+For example we have 2 groups by default its `pvpOnIronArmor` and `pvpOnMythicItems`
+```
+Set-of-items-Groups:
+  pvpOnIronArmor:
+    - MyCustomSwordSkins
+    - CustomHats
+    - CustomChestPlates
+    - CustomLeggings
+    - CustomBoots
+  pvpOnMythicItems:
+    - MythicSwordSkins
+    - MythicHats
+    - MythicChestPlates
+    - MythicLeggings
+    - MythicBoots
+```
+Player can have only 1 group. otherwise player will recieve every item from every group.
+You can set player's group using command
+>/pvz setgroup <playername> <group>
+>for example /pvz setgroup MrDarkiMC pvpOnIronArmor
+From this moment player will obtain all the items that contains in pvpOnIronArmor group
+
+But you also have to specify witch item of item-list player will obtain using command
+>/pvz setitem <player> <itemgroup> <item>
+>for example /pvz setitem MrDarkiMC MyCustomSwordSkins DefaultSword
+
+```
+Single-Item-Groups:
+  MyCustomSwordSkins:
+    DefaultSword: IRON_SWORD 1 type:0 modeldata:0
+    KatanaSword: IRON_SWORD 1 type:0 modeldata:12345
+  CustomHats:
+    DefaultHat: AIR 1 type:39
+    SamuraiHat: IRON_HELMET 1 type:39 modeldata:12345
+```
