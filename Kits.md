@@ -17,8 +17,8 @@ Set-of-items-Groups:
 ```
 Player can have only 1 group. otherwise player will recieve every item from every group.
 You can set player's group using command
->/pvz setgroup <playername> <group>
->for example /pvz setgroup MrDarkiMC pvpOnIronArmor
+`>/pvz setgroup <playername> <group>`
+`>for example /pvz setgroup MrDarkiMC pvpOnIronArmor<br />`
 From this moment player will obtain all the items that contains in pvpOnIronArmor group
 
 But you also have to specify witch item of item-list player will obtain using command.<br />
