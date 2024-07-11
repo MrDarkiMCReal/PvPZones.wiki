@@ -11,9 +11,9 @@ So basicly every feature that plugin has will be working only in world that you 
 When player die he will be spawned in world you set in **world** section.
 
 location:<br />
-  world: "pvp_world"`<br />
-  x: 20 #respawning coords<br />
-  y: 25 #respawning coords<br />
-  z: 30 #respawning coords<br />
-  yaw: 0.0 #respawning direction<br />
-  pitch: 0.0 #respawning direction<br />
+__world: "pvp_world"`<br />
+__x: 20 #respawning coords<br />
+__y: 25 #respawning coords<br />
+__z: 30 #respawning coords<br />
+__yaw: 0.0 #respawning direction<br />
+__pitch: 0.0 #respawning direction<br />
