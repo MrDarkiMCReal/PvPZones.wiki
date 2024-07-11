@@ -1,3 +1,5 @@
+
+***
 First of all. You have to choose world where deathmatch is active
 
 I recommend you to use dedicated world to this game mode.
