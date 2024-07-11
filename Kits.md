@@ -21,9 +21,9 @@ You can set player's group using command
 >for example /pvz setgroup MrDarkiMC pvpOnIronArmor
 From this moment player will obtain all the items that contains in pvpOnIronArmor group
 
-But you also have to specify witch item of item-list player will obtain using command
->/pvz setitem <player> <itemgroup> <item>
->for example /pvz setitem MrDarkiMC MyCustomSwordSkins DefaultSword
+But you also have to specify witch item of item-list player will obtain using command.<br />
+>/pvz setitem <player> <itemgroup> <item><br />
+>for example /pvz setitem MrDarkiMC MyCustomSwordSkins DefaultSword<br />
 
 ```
 Single-Item-Groups:
