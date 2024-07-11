@@ -12,7 +12,6 @@ When player die he will be spawned in world you set in **world** section
 
 
   x: 20 #respawning coords
-
   y: 25 #respawning coords
 
   z: 30 #respawning coords
