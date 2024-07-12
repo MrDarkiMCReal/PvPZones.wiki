@@ -8,8 +8,14 @@ If you just downloaded the plugin and wants to quickly get started follow next s
 
 3)Create PVP area using WorldGuard plugin(select edges and /rg claim pvp-zone). When player enters that region he will obtain kit.<br />
 4)Specify permissions for kits<br />
-4.1)Add a group permission to a player `pvpzones.group.pvpOnIronArmor` where pvpOnIronArmor is a default kit in section `Set-of-items-Groups` in config.yml<br />
-4.2)Add a permission to each item in that kit (Explanation why its work like that will be in Skins Page)<br />
+* Add a group permission to a player `pvpzones.group.pvpOnIronArmor` where pvpOnIronArmor is a default kit in section `Set-of-items-Groups` in config.yml<br />
+* You can do it using command
+```
+/pvz setgroup <player> <group>
+/pvz setgroup MrDarkiMC MyCustomSwordSkins pvpOnIronArmor
+```
+* Add a permission to each item in that kit (Explanation why its work like that will be in Skins Page)<br />
+
 Just add a permissions <br />
 ```
 pvpzones.wear.MyCustomSwordSkins.DefaultSword
@@ -18,4 +24,20 @@ pvpzones.wear.CustomChestPlates.DefaultChest
 pvpzones.wear.CustomLeggings.DefaultLegs
 pvpzones.wear.CustomBoots.DefaultBoots 
 ```
-4.3)
+* You can do it using command
+```
+/pvz setitem <player> <itemgroup> <item>
+/pvz setitem MrDarkiMC MyCustomSwordSkins DefaultSword
+```
+
+5)Set respawning point (Actually not nessasary) using command <br />
+`/pvz setspawn` <br />
+This command set the world x y z yaw pitch location to spawn so when player died he will be instantly respawn to this coordinates
+
+6)Open config.yml and set `WorldGuard regionToEquip: "pvp-arena"` name of your pvp region
+
+From this time you have all done with setups. Players with permissions will obtain items from kits and everything going to work.
+
+Make sure everything is working only in world you set in file config.yml in section Location world
+Or in the world where you type command /pvz setspawn
+
