@@ -1,3 +1,5 @@
+Thats simple explanation. For full-guide please follow [PvPZones-Skins](https://github.com/MrDarkiMCReal/PvPZones/wiki/Skins)
+
 Player will obtain set of items contains in `Set-of-items-Groups` <br />
 For example we have 2 groups by default its `pvpOnIronArmor` and `pvpOnMythicItems`
 ```
