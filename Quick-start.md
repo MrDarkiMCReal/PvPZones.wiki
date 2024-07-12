@@ -4,7 +4,8 @@ If you just downloaded the plugin and wants to quickly get started follow next s
 >make sure you have ItemsAdder and WorldGuard installed (required) <br />
 
 2)Create dedicated PVP world (recommended)
->you can use plugins such an Multiverse-core or just use world_nether `or normal world if you running lobby server`
+>you can use plugins such an Multiverse-core or just use world_nether `or normal world if you running lobby server` <br />
+
 3)Create PVP area using WorldGuard plugin(select edges and /rg claim pvp-zone). When player enters that region he will obtain kit.
 4)Specify permissions for kits
 4.1)Add a group permission to a player `pvpzones.group.pvpOnIronArmor` where pvpOnIronArmor is a default kit in section `Set-of-items-Groups` in config.yml
