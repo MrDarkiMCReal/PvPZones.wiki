@@ -36,3 +36,10 @@ Single-Item-Groups:
     DefaultHat: AIR 1 type:39
     SamuraiHat: IRON_HELMET 1 type:39 modeldata:12345
 ```
+
+Enchantments:
+You can add enchantments just placing them in line of an item. for example:
+  MyCustomSwordSkins:
+    DefaultSword: IRON_SWORD 1 type:0 modeldata:0 sharpness:5
+You are able to pick enchantments from spigot WIKI to apply enchantments correctly
+https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
